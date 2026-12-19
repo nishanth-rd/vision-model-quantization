@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets & downloaded weights
+data/
+datasets/
+*.pt
+*.pth
+*.onnx
+
+# Exported OpenVINO IR and experiment outputs
+artifacts/
+outputs/
+*.xml
+*.bin
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
